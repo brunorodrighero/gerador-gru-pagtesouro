@@ -29,28 +29,28 @@ Antes de executar a aplicação, certifique-se de que você tem os seguintes ite
 
 ## ⚙️ Instalação
 
-1.  **Clone o repositório:**
+1. **Clone o repositório:**
     ```bash
-    git clone [https://github.com/seu-usuario/seu-repositorio.git](https://github.com/seu-usuario/seu-repositorio.git)
-    cd seu-repositorio
+    git clone https://github.com/brunorodrighero/gerador-gru-pagtesouro.git
+    cd gerador-gru-pagtesouro
     ```
 
-2.  **Crie um ambiente virtual (recomendado):**
+2. **Crie um ambiente virtual (recomendado):**
     ```bash
     python -m venv venv
     ```
 
-3.  **Ative o ambiente virtual:**
-    * **Windows:**
+3. **Ative o ambiente virtual:**
+    - **Windows:**
         ```bash
         .\venv\Scripts\activate
         ```
-    * **Linux/macOS:**
+    - **Linux/macOS:**
         ```bash
         source venv/bin/activate
         ```
 
-4.  **Instale as dependências:**
+4. **Instale as dependências:**
     ```bash
     pip install -r requirements.txt
     ```
